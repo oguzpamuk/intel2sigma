@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+
+# intel2sigma output
+intel2sigma-output/
+out/
+
+# Secrets: never commit these
+.env
+.env.*
+credentials.json
+*.key
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/

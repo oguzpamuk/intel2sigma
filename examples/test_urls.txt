@@ -1,0 +1,12 @@
+# Reports from different publishers, for checking that intel2sigma copes with
+# different page layouts. One URL or file path per line.
+#
+#   intel2sigma batch examples/test_urls.txt -o batch-out --ingest-only   (free, no API key)
+#   intel2sigma batch examples/test_urls.txt -o batch-out                 (full run, uses the API)
+
+https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/
+https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
+https://www.elastic.co/security-labs/telepuz-maas-malware-clickfix
+https://www.elastic.co/security-labs/tclbanker-brazilian-banking-trojan
+https://blog.talosintelligence.com/new-lua-based-malware-lucidrook/
+https://blog.talosintelligence.com/uat-9686/
