@@ -62,7 +62,7 @@
 Requires Python 3.11+ and an Anthropic API key.
 
 ```console
-$ git clone https://github.com/YOUR_USERNAME/intel2sigma && cd intel2sigma
+$ git clone https://github.com/oguzpamuk/intel2sigma && cd intel2sigma
 $ ./install.sh                     # Windows (PowerShell): .\install.ps1
 $ source .venv/bin/activate        # Windows: .venv\Scripts\Activate.ps1
 $ intel2sigma auth login           # stores your key securely, see below
